@@ -1,0 +1,33 @@
+.photo-card {
+  background-color: #1a1a1a;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+
+  width: 320px;
+}
+
+.photo-card:hover {
+  transform: scale(1.03);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.photo-info {
+  padding: 20px;
+}
+
+.photo-info h3 {
+  margin-bottom: 10px;
+}
+
+.photo-info p {
+  margin-bottom: 15px;
+}
